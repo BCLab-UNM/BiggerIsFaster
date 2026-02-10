@@ -1,8 +1,5 @@
-Required:
-1)MASON libraries. MASON installation guide is available at: https://cs.gmu.edu/~eclab/projects/mason/
-2)JDK 1.8
 
-BIGGER IS BETTER: IMMUNE SEARCH SCALING
+BIGGER IS FASTER IN THE ADAPTIVE IMMUNE RESPONSE
 =====================================
 
 This repository contains simulation code and analysis files for the
@@ -61,6 +58,11 @@ Key outputs include:
 These outputs are exported and subsequently analyzed using the Jupyter
 notebooks in the root directory.
 
+--------------------------------------------------
+REQUIRED:
+--------------------------------------------------
+1)MASON libraries. MASON installation guide is available at: https://cs.gmu.edu/~eclab/projects/mason/
+2)JDK 1.8
 
 --------------------------------------------------
 ANALYSIS WORKFLOW
